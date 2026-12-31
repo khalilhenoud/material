@@ -24,7 +24,6 @@ extern "C" {
 
 
 ////////////////////////////////////////////////////////////////////////////////
-//| material_asset_t, '*' = material_asset
 //|=============================================================================
 //| OPERATION                   | SUPPORTED
 //|=============================================================================
@@ -97,7 +96,7 @@ void
 material_asset_deserialize(
   void *dst,
   const allocator_t *allocator,
-  binary_stream_t* stream);
+  binary_stream_t *stream);
 
 MATERIAL_API
 size_t

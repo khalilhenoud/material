@@ -23,7 +23,6 @@ extern "C" {
 
 
 ////////////////////////////////////////////////////////////////////////////////
-//| bulk_material_asset_t, '*' = bulk_material_asset
 //|=============================================================================
 //| OPERATION                   | SUPPORTED
 //|=============================================================================
@@ -77,7 +76,7 @@ void
 bulk_material_asset_deserialize(
   void *dst,
   const allocator_t *allocator,
-  binary_stream_t* stream);
+  binary_stream_t *stream);
 
 MATERIAL_API
 size_t
